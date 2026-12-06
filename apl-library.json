@@ -1,0 +1,20 @@
+{
+  "name": "python_cas",
+  "package": "python-cas",
+  "version": "1.0.0",
+  "title": "مكتبة python_cas — مكتبة cas للغة APL للغة APL",
+  "description": "مكتبة cas للغة APL. كلمات عربية للغة APL تلف حزمة cas.",
+  "entry": "python_cas_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-cas"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "python_cas"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-python_cas"
+}
